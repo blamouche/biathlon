@@ -181,7 +181,7 @@ export default function CalendarView({ calendar, version }: { calendar: Calendar
         <section className="flex flex-wrap gap-3 items-center">
           {origin && (
             <a
-              href={`webcal://${origin}/calendar.ics`}
+              href={`webcal://${origin}${process.env.NEXT_PUBLIC_BASE_PATH}/calendar.ics`}
               title={t.subscribeHint}
               className="px-4 py-2 text-sm font-medium bg-green-500 text-black hover:bg-green-400"
             >
