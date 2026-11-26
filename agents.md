@@ -18,14 +18,7 @@ Ce fichier contient les règles et bonnes pratiques à suivre lors de modificati
   - Version PATCH : Corrections de bugs mineurs
 
 ### Statut actuel
-- Version actuelle : `1.0.0`
-- Note : Le numéro de version n'est actuellement **pas affiché** dans le footer de l'application
-- Le footer est présent dans 5 fichiers différents :
-  - `/app/[locale]/page.tsx`
-  - `/app/[locale]/dashboard/page.tsx`
-  - `/app/[locale]/event/[eventId]/page.tsx`
-  - `/app/[locale]/event/[eventId]/race/[raceId]/page.tsx`
-  - `/app/[locale]/athlete/[ibuId]/page.tsx`
+- Le numéro de version est affiché dans le footer de l'application (`components/CalendarView.tsx`), lu depuis `package.json`
 
 ---
 

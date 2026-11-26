@@ -1,0 +1,177 @@
+{
+  "seasonId": "2627",
+  "seasonLabel": "2026-2027",
+  "events": [
+    {
+      "eventId": "BT2627SWRLCP01",
+      "name": "LaVita IBU World Cup Biathlon",
+      "location": "Kontiolahti",
+      "nat": "FIN",
+      "country": "Finland",
+      "startDate": "2026-11-23T12:00:00Z",
+      "firstRaceDate": "2026-11-26T15:15:00Z",
+      "endDate": "2026-11-29T12:00:00Z",
+      "races": [
+        {
+          "raceId": "BT2627SWRLCP01SMIN",
+          "description": "Men's 20km Individual",
+          "startTime": "2026-11-26T15:15:00Z",
+          "discipline": "IN",
+          "category": "SM",
+          "venue": "Biathlon Stadium Kontiolahti"
+        },
+        {
+          "raceId": "BT2627SWRLCP01SWIN",
+          "description": "Women's 15km Individual",
+          "startTime": "2026-11-27T15:15:00Z",
+          "discipline": "IN",
+          "category": "SW",
+          "venue": "Biathlon Stadium Kontiolahti"
+        },
+        {
+          "raceId": "BT2627SWRLCP01MXSR",
+          "description": "Single Mixed Relay (W+M)",
+          "startTime": "2026-11-28T12:10:00Z",
+          "discipline": "SR",
+          "category": "MX",
+          "venue": "Biathlon Stadium Kontiolahti"
+        },
+        {
+          "raceId": "BT2627SWRLCP01MXRL",
+          "description": "Mixed Relay (W+M)",
+          "startTime": "2026-11-28T14:15:00Z",
+          "discipline": "RL",
+          "category": "MX",
+          "venue": "Biathlon Stadium Kontiolahti"
+        },
+        {
+          "raceId": "BT2627SWRLCP01SMSP",
+          "description": "Men's 10km Sprint",
+          "startTime": "2026-11-29T12:00:00Z",
+          "discipline": "SP",
+          "category": "SM",
+          "venue": "Biathlon Stadium Kontiolahti"
+        },
+        {
+          "raceId": "BT2627SWRLCP01SWSP",
+          "description": "Women's 7.5km Sprint",
+          "startTime": "2026-11-29T15:15:00Z",
+          "discipline": "SP",
+          "category": "SW",
+          "venue": "Biathlon Stadium Kontiolahti"
+        }
+      ]
+    },
+    {
+      "eventId": "BT2627SWRLCP02",
+      "name": "LaVita IBU World Cup Biathlon",
+      "location": "Hochfilzen",
+      "nat": "AUT",
+      "country": "Austria",
+      "startDate": "2026-11-30T12:00:00Z",
+      "firstRaceDate": "2026-12-04T10:25:00Z",
+      "endDate": "2026-12-06T12:00:00Z",
+      "races": []
+    },
+    {
+      "eventId": "BT2627SWRLCP03",
+      "name": "LaVita IBU World Cup Biathlon",
+      "location": "Le Grand Bornand",
+      "nat": "FRA",
+      "country": "France",
+      "startDate": "2026-12-07T12:00:00Z",
+      "firstRaceDate": "2026-12-10T13:15:00Z",
+      "endDate": "2026-12-13T12:00:00Z",
+      "races": []
+    },
+    {
+      "eventId": "BT2627SWRLCP04",
+      "name": "LaVita IBU World Cup Biathlon",
+      "location": "Pokljuka",
+      "nat": "SLO",
+      "country": "Slovenia",
+      "startDate": "2026-12-31T12:00:00Z",
+      "firstRaceDate": "2027-01-02T10:25:00Z",
+      "endDate": "2027-01-03T12:00:00Z",
+      "races": []
+    },
+    {
+      "eventId": "BT2627SWRLCP05",
+      "name": "LaVita IBU World Cup Biathlon",
+      "location": "Ruhpolding",
+      "nat": "GER",
+      "country": "Germany",
+      "startDate": "2027-01-04T12:00:00Z",
+      "firstRaceDate": "2027-01-06T13:15:00Z",
+      "endDate": "2027-01-10T12:00:00Z",
+      "races": []
+    },
+    {
+      "eventId": "BT2627SWRLCP06",
+      "name": "LaVita IBU World Cup Biathlon",
+      "location": "Antholz-Anterselva",
+      "nat": "ITA",
+      "country": "Italy",
+      "startDate": "2027-01-11T12:00:00Z",
+      "firstRaceDate": "2027-01-14T13:15:00Z",
+      "endDate": "2027-01-17T12:00:00Z",
+      "races": []
+    },
+    {
+      "eventId": "BT2627SWRLCP07",
+      "name": "LaVita IBU World Cup Biathlon",
+      "location": "Nove Mesto na Morave",
+      "nat": "CZE",
+      "country": "Czechia",
+      "startDate": "2027-01-18T12:00:00Z",
+      "firstRaceDate": "2027-01-21T15:30:00Z",
+      "endDate": "2027-01-24T12:00:00Z",
+      "races": []
+    },
+    {
+      "eventId": "BT2627SWRLCH__",
+      "name": "LaVita IBU World Championships Biathlon",
+      "location": "Otepaa",
+      "nat": "EST",
+      "country": "Estonia",
+      "startDate": "2027-02-07T12:00:00Z",
+      "firstRaceDate": "2027-02-10T15:10:00Z",
+      "endDate": "2027-02-21T12:00:00Z",
+      "races": []
+    },
+    {
+      "eventId": "BT2627SWRLCP08",
+      "name": "LaVita IBU World Cup Biathlon",
+      "location": "Oberhof",
+      "nat": "GER",
+      "country": "Germany",
+      "startDate": "2027-03-01T12:00:00Z",
+      "firstRaceDate": "2027-03-04T13:45:00Z",
+      "endDate": "2027-03-07T12:00:00Z",
+      "races": []
+    },
+    {
+      "eventId": "BT2627SWRLCP09",
+      "name": "LaVita IBU World Cup Biathlon",
+      "location": "Oestersund",
+      "nat": "SWE",
+      "country": "Sweden",
+      "startDate": "2027-03-08T12:00:00Z",
+      "firstRaceDate": "2027-03-11T15:10:00Z",
+      "endDate": "2027-03-14T12:00:00Z",
+      "races": []
+    },
+    {
+      "eventId": "BT2627SWRLCP10",
+      "name": "LaVita IBU World Cup Biathlon",
+      "location": "Oslo Holmenkollen",
+      "nat": "NOR",
+      "country": "Norway",
+      "startDate": "2027-03-15T12:00:00Z",
+      "firstRaceDate": "2027-03-18T15:30:00Z",
+      "endDate": "2027-03-21T12:00:00Z",
+      "races": []
+    }
+  ],
+  "updatedAt": "2026-11-26T13:14:34.559Z"
+}

@@ -1,11 +1,11 @@
 {
   "name": "biathlon",
-  "version": "1.32.0",
-  "description": "App for live biathlon results",
+  "version": "1.33.0",
+  "description": "Static Biathlon World Cup calendar",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
+    "fetch-calendar": "node scripts/fetch-calendar.mjs",
     "lint": "next lint"
   },
   "repository": {
@@ -16,15 +16,11 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "leaflet": "^1.9.4",
     "next": "^16.1.2",
-    "next-intl": "^4.7.0",
     "react": "^19.2.3",
-    "react-dom": "^19.2.3",
-    "react-leaflet": "^5.0.0"
+    "react-dom": "^19.2.3"
   },
   "devDependencies": {
-    "@types/leaflet": "^1.9.21",
     "@types/node": "^25.0.9",
     "@types/react": "^19.2.8",
     "@types/react-dom": "^19.2.3",
