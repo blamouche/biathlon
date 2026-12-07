@@ -131,7 +131,56 @@
       "startDate": "2026-12-07T12:00:00Z",
       "firstRaceDate": "2026-12-10T13:15:00Z",
       "endDate": "2026-12-13T12:00:00Z",
-      "races": []
+      "races": [
+        {
+          "raceId": "BT2627SWRLCP03SWSP",
+          "description": "Women's 7.5km Sprint",
+          "startTime": "2026-12-10T13:15:00Z",
+          "discipline": "SP",
+          "category": "SW",
+          "venue": "Le Grand-Bornand Biathlon Arena"
+        },
+        {
+          "raceId": "BT2627SWRLCP03SMSP",
+          "description": "Men's 10km Sprint",
+          "startTime": "2026-12-11T13:15:00Z",
+          "discipline": "SP",
+          "category": "SM",
+          "venue": "Le Grand-Bornand Biathlon Arena"
+        },
+        {
+          "raceId": "BT2627SWRLCP03SWPU",
+          "description": "Women's 10km Pursuit",
+          "startTime": "2026-12-12T11:15:00Z",
+          "discipline": "PU",
+          "category": "SW",
+          "venue": "Le Grand-Bornand Biathlon Arena"
+        },
+        {
+          "raceId": "BT2627SWRLCP03SMPU",
+          "description": "Men's 12.5km Pursuit",
+          "startTime": "2026-12-12T13:45:00Z",
+          "discipline": "PU",
+          "category": "SM",
+          "venue": "Le Grand-Bornand Biathlon Arena"
+        },
+        {
+          "raceId": "BT2627SWRLCP03SWMS",
+          "description": "Women's 12.5km Mass Start",
+          "startTime": "2026-12-13T11:15:00Z",
+          "discipline": "MS",
+          "category": "SW",
+          "venue": "Le Grand-Bornand Biathlon Arena"
+        },
+        {
+          "raceId": "BT2627SWRLCP03SMMS",
+          "description": "Men's 15km Mass Start",
+          "startTime": "2026-12-13T13:45:00Z",
+          "discipline": "MS",
+          "category": "SM",
+          "venue": "Le Grand-Bornand Biathlon Arena"
+        }
+      ]
     },
     {
       "eventId": "BT2627SWRLCP04",
@@ -222,5 +271,5 @@
       "races": []
     }
   ],
-  "updatedAt": "2026-11-30T16:35:45.884Z"
+  "updatedAt": "2026-12-07T16:40:43.455Z"
 }
