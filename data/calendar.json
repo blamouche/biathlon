@@ -191,7 +191,40 @@
       "startDate": "2026-12-31T12:00:00Z",
       "firstRaceDate": "2027-01-02T10:25:00Z",
       "endDate": "2027-01-03T12:00:00Z",
-      "races": []
+      "races": [
+        {
+          "raceId": "BT2627SWRLCP04SMSP",
+          "description": "Men's 10km Sprint",
+          "startTime": "2027-01-02T10:25:00Z",
+          "discipline": "SP",
+          "category": "SM",
+          "venue": "Sports Centre Triglav Pokljuka"
+        },
+        {
+          "raceId": "BT2627SWRLCP04SWSP",
+          "description": "Women's 7.5km Sprint",
+          "startTime": "2027-01-02T13:10:00Z",
+          "discipline": "SP",
+          "category": "SW",
+          "venue": "Sports Centre Triglav Pokljuka"
+        },
+        {
+          "raceId": "BT2627SWRLCP04SMRL",
+          "description": "Men's 4x7.5km Relay",
+          "startTime": "2027-01-03T10:35:00Z",
+          "discipline": "RL",
+          "category": "SM",
+          "venue": "Sports Centre Triglav Pokljuka"
+        },
+        {
+          "raceId": "BT2627SWRLCP04SWRL",
+          "description": "Women's 4x6km Relay",
+          "startTime": "2027-01-03T13:15:00Z",
+          "discipline": "RL",
+          "category": "SW",
+          "venue": "Sports Centre Triglav Pokljuka"
+        }
+      ]
     },
     {
       "eventId": "BT2627SWRLCP05",
@@ -271,5 +304,5 @@
       "races": []
     }
   ],
-  "updatedAt": "2026-12-09T18:42:42.373Z"
+  "updatedAt": "2026-12-14T21:59:04.538Z"
 }
